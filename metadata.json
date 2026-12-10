@@ -1,0 +1,6 @@
+{
+  "name": "USEATIFY — ULIS Homies Seat Sync",
+  "description": "Hệ thống tra cứu và đồng bộ chỗ ngồi không gian học tập cộng đồng Homies dành cho sinh viên Trường Đại học Ngoại ngữ - ĐHQGHN (ULIS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
